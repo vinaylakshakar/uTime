@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>CarbManager</string>
+		<string>Sensa</string>
+		<string>Keto</string>
+		<string>Happy Cow</string>
+		<string>ForksOverKnives</string>
+		<string>FoodMonster</string>
+		<string>NomnomPaleo</string>
+		<string>Yummly</string>
+		<string>Paleo Diet Plan</string>
+		<string>Cookpad</string>
+		<string>Yummly</string>
+		<string>Food.com</string>
+		<string>BigOven</string>
+		<string>Yummly</string>
+		<string>Allrecipies</string>
+		<string>24HourGO</string>
+		<string>LAFitness</string>
+		<string>Equinox</string>
+		<string>Sweat: Kayla Itsines</string>
+		<string>Beachbody</string>
+		<string>Instagram fitness page</string>
+		<string>Classpass</string>
+		<string>Apple Activity app</string>
+		<string>Runkeeper</string>
+		<string>ThinkUp</string>
+		<string>I am</string>
+		<string>Instar Affirmation Writer</string>
+		<string>Grateful</string>
+		<string>Happify</string>
+		<string>Shine</string>
+		<string>Hemmingway</string>
+		<string>Oflow</string>
+		<string>The brainstormer</string>
+		<string>Headspace</string>
+		<string>Insight Timer</string>
+		<string>Calm</string>
+		<string>Google maps search</string>
+		<string>Google TM teacher</string>
+		<string>Google TM practices/articlecs</string>
+		<string>Skincare routine</string>
+		<string>YouCam Makeup</string>
+		<string>Beatylish</string>
+		<string>Yelp</string>
+		<string>YouCam Nails</string>
+		<string>Glamsquad</string>
+		<string>Perfect365</string>
+		<string>Google best bath products</string>
+		<string>Skype</string>
+	</array>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+		<key>NSExceptionDomains</key>
+		<dict>
+			<key>yourdomain.com</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+				<key>NSTemporaryExceptionMinimumTLSVersion</key>
+				<string>TLSv1.1</string>
+			</dict>
+		</dict>
+	</dict>
+	<key>NSCalendarsUsageDescription</key>
+	<string>$(PRODUCT_NAME) want to use your calendar for add event.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Using camera to change profile picture.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Needs permission </string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Needs permission </string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Always and in usage permissions</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>always permissions</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>We want to get current location</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>To play audio tracks of the program.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>$(PRODUCT_NAME) want to use reminders.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Avenir-LT-Std-35-Light.ttf</string>
+		<string>Avenir-LT-Std-35-Light-Oblique.ttf</string>
+		<string>Avenir-LT-Std-45-Book.ttf</string>
+		<string>Avenir-LT-Std-55-Roman.ttf</string>
+		<string>Avenir-LT-Std-65-Medium.ttf</string>
+		<string>Avenir-LT-Std-65-Medium-Oblique.ttf</string>
+		<string>Avenir-LT-Std-85-Heavy.ttf</string>
+		<string>Avenir-LT-Std-95-Black.ttf</string>
+		<string>Roboto-Regular.ttf</string>
+		<string>Roboto-Bold.ttf</string>
+		<string>Roboto-Medium.ttf</string>
+		<string>HKGrotesk-Light.ttf</string>
+		<string>HKGrotesk-Medium.ttf</string>
+		<string>HKGrotesk-SemiBold.ttf</string>
+		<string>Graphik-Extralight.ttf</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Light</string>
+</dict>
+</plist>

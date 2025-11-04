@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>U-Time.ipa</key>
+	<array>
+		<dict>
+			<key>architectures</key>
+			<array>
+				<string>arm64</string>
+			</array>
+			<key>certificate</key>
+			<dict>
+				<key>SHA1</key>
+				<string>34A22596CB46EE17F9343C52874B45324DEE9BA7</string>
+				<key>dateExpires</key>
+				<string>21/11/20</string>
+				<key>type</key>
+				<string>Apple Development</string>
+			</dict>
+			<key>embeddedBinaries</key>
+			<array>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>34A22596CB46EE17F9343C52874B45324DEE9BA7</string>
+						<key>dateExpires</key>
+						<string>21/11/20</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>Charts.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>ZG4AUSCT9T</string>
+						<key>name</key>
+						<string>Silstone Group Inc.</string>
+					</dict>
+				</dict>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>34A22596CB46EE17F9343C52874B45324DEE9BA7</string>
+						<key>dateExpires</key>
+						<string>21/11/20</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>IQKeyboardManagerSwift.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>ZG4AUSCT9T</string>
+						<key>name</key>
+						<string>Silstone Group Inc.</string>
+					</dict>
+				</dict>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>34A22596CB46EE17F9343C52874B45324DEE9BA7</string>
+						<key>dateExpires</key>
+						<string>21/11/20</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>SideMenu.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>ZG4AUSCT9T</string>
+						<key>name</key>
+						<string>Silstone Group Inc.</string>
+					</dict>
+				</dict>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>34A22596CB46EE17F9343C52874B45324DEE9BA7</string>
+						<key>dateExpires</key>
+						<string>21/11/20</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>SwiftCharts.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>ZG4AUSCT9T</string>
+						<key>name</key>
+						<string>Silstone Group Inc.</string>
+					</dict>
+				</dict>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>34A22596CB46EE17F9343C52874B45324DEE9BA7</string>
+						<key>dateExpires</key>
+						<string>21/11/20</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>TTGTagCollectionView.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>ZG4AUSCT9T</string>
+						<key>name</key>
+						<string>Silstone Group Inc.</string>
+					</dict>
+				</dict>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>34A22596CB46EE17F9343C52874B45324DEE9BA7</string>
+						<key>dateExpires</key>
+						<string>21/11/20</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>iOSDropDown.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>ZG4AUSCT9T</string>
+						<key>name</key>
+						<string>Silstone Group Inc.</string>
+					</dict>
+				</dict>
+			</array>
+			<key>entitlements</key>
+			<dict>
+				<key>application-identifier</key>
+				<string>ZG4AUSCT9T.com.silstone.utime</string>
+				<key>com.apple.developer.applesignin</key>
+				<array>
+					<string>Default</string>
+				</array>
+				<key>com.apple.developer.team-identifier</key>
+				<string>ZG4AUSCT9T</string>
+				<key>get-task-allow</key>
+				<true/>
+			</dict>
+			<key>name</key>
+			<string>yoÜ.app</string>
+			<key>profile</key>
+			<dict>
+				<key>UUID</key>
+				<string>e0df4fd0-da44-4d7e-8f7f-b9bed8ed5430</string>
+				<key>name</key>
+				<string>iOS Team Provisioning Profile: com.silstone.utime</string>
+			</dict>
+			<key>team</key>
+			<dict>
+				<key>id</key>
+				<string>ZG4AUSCT9T</string>
+				<key>name</key>
+				<string>Silstone Group Inc.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

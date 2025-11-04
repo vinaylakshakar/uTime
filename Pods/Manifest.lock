@@ -1,0 +1,52 @@
+PODS:
+  - Alamofire (4.9.1)
+  - Charts (3.5.0):
+    - Charts/Core (= 3.5.0)
+  - Charts/Core (3.5.0)
+  - iOSDropDown (0.3.4)
+  - iProgressHUD (1.1.1)
+  - IQKeyboardManagerSwift (6.5.5)
+  - SDWebImage (5.8.3):
+    - SDWebImage/Core (= 5.8.3)
+  - SDWebImage/Core (5.8.3)
+  - SideMenu (6.4.8)
+  - SwiftCharts (0.6.5)
+  - TTGTagCollectionView (1.11.1)
+
+DEPENDENCIES:
+  - Alamofire (~> 4.7)
+  - Charts
+  - iOSDropDown
+  - iProgressHUD
+  - IQKeyboardManagerSwift
+  - SDWebImage
+  - SideMenu
+  - SwiftCharts
+  - TTGTagCollectionView
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - Charts
+    - iOSDropDown
+    - iProgressHUD
+    - IQKeyboardManagerSwift
+    - SDWebImage
+    - SideMenu
+    - SwiftCharts
+    - TTGTagCollectionView
+
+SPEC CHECKSUMS:
+  Alamofire: 85e8a02c69d6020a0d734f6054870d7ecb75cf18
+  Charts: 40a08591df1f8ad5c223ddedfb1a06da92f24f7c
+  iOSDropDown: c10a761f9a00c3f1cc9d3bce43ae504628e2f692
+  iProgressHUD: caa742128253c97f2c2e1ec59e2bbe6cf689df6a
+  IQKeyboardManagerSwift: 0fb93310284665245591f50f7a5e38de615960b7
+  SDWebImage: 112503ec94a5a2a41869503844a15e8d8f1ead5c
+  SideMenu: 4a891be552d30bb6fa87ad404d62e485f8450c34
+  SwiftCharts: 2e755ea292f0b87d3e4b2c1eb5afc080a20cdc15
+  TTGTagCollectionView: 86fcbfa6a7493c9e860b01c2e693cffc8acf6de1
+
+PODFILE CHECKSUM: 287ca5a9d7e4870f42a05437bd9507188f514198
+
+COCOAPODS: 1.8.3

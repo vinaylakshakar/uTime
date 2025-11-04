@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="StatisticsCVCell" id="gTV-IL-0wX" customClass="StatisticsCVCell" customModule="you" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="30" height="200"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="30" height="200"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="K30-Bj-g5F">
+                        <rect key="frame" x="-1" y="0.0" width="35" height="200"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="h5x-32-Eiu">
+                                <rect key="frame" x="0.0" y="0.0" width="25" height="25"/>
+                                <viewLayoutGuide key="safeArea" id="PQW-tX-FOh"/>
+                                <color key="backgroundColor" name="Art"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="44R-tx-jNX"/>
+                                    <constraint firstAttribute="width" constant="25" id="bui-f7-pbJ"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusV">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7QJ-fr-ly2">
+                                <rect key="frame" x="0.0" y="25" width="25" height="25"/>
+                                <viewLayoutGuide key="safeArea" id="i5s-Ld-C6h"/>
+                                <color key="backgroundColor" name="Music"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="Oe4-As-OFL"/>
+                                    <constraint firstAttribute="width" constant="25" id="pdA-If-rpE"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusV">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="y5t-fB-c3d">
+                                <rect key="frame" x="0.0" y="50" width="25" height="25"/>
+                                <viewLayoutGuide key="safeArea" id="nUT-cj-DWz"/>
+                                <color key="backgroundColor" name="Read"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="Dki-oQ-XtJ"/>
+                                    <constraint firstAttribute="width" constant="25" id="Meh-w5-sQQ"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusV">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="3fF-FU-t1l">
+                                <rect key="frame" x="0.0" y="75" width="25" height="25"/>
+                                <color key="backgroundColor" name="Journal"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="Pik-VV-TGT"/>
+                                    <constraint firstAttribute="width" constant="25" id="brS-sQ-YvO"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusV">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="33t-Pl-p4g">
+                                <rect key="frame" x="0.0" y="100" width="25" height="25"/>
+                                <color key="backgroundColor" name="Wellness"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="Dr8-0r-Uak"/>
+                                    <constraint firstAttribute="width" constant="25" id="Xow-GI-by4"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusV">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="90E-02-h30">
+                                <rect key="frame" x="0.0" y="125" width="25" height="25"/>
+                                <color key="backgroundColor" name="Exercise"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="Puw-Jq-sCa"/>
+                                    <constraint firstAttribute="width" constant="25" id="i4q-zh-5PZ"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fHW-Iw-clb">
+                                <rect key="frame" x="0.0" y="150" width="25" height="25"/>
+                                <color key="backgroundColor" name="Cook"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="3Sf-v0-ZCO"/>
+                                    <constraint firstAttribute="width" constant="25" id="k5p-Jk-CsO"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusV">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="uD1-ES-aO6">
+                                <rect key="frame" x="0.0" y="175" width="25" height="25"/>
+                                <color key="backgroundColor" name="Meditation"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="25" id="1zr-5L-FDI"/>
+                                    <constraint firstAttribute="height" constant="25" id="t87-u3-dkM"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusV">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="wqW-I3-Maj"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="fHW-Iw-clb" firstAttribute="top" secondItem="90E-02-h30" secondAttribute="bottom" id="94F-bc-fyG"/>
+                            <constraint firstItem="y5t-fB-c3d" firstAttribute="leading" secondItem="wqW-I3-Maj" secondAttribute="leading" id="BcE-Xb-MkY"/>
+                            <constraint firstItem="h5x-32-Eiu" firstAttribute="centerX" secondItem="K30-Bj-g5F" secondAttribute="centerX" constant="-5" id="N4M-GV-3gI"/>
+                            <constraint firstItem="7QJ-fr-ly2" firstAttribute="leading" secondItem="y5t-fB-c3d" secondAttribute="leading" id="QY1-Ur-LPD"/>
+                            <constraint firstItem="uD1-ES-aO6" firstAttribute="bottom" secondItem="wqW-I3-Maj" secondAttribute="bottom" id="VMK-lr-RpS"/>
+                            <constraint firstItem="33t-Pl-p4g" firstAttribute="top" secondItem="3fF-FU-t1l" secondAttribute="bottom" id="XUA-Ks-cXM"/>
+                            <constraint firstItem="90E-02-h30" firstAttribute="top" secondItem="33t-Pl-p4g" secondAttribute="bottom" id="Z6Z-rd-QPb"/>
+                            <constraint firstItem="7QJ-fr-ly2" firstAttribute="top" secondItem="h5x-32-Eiu" secondAttribute="bottom" id="aqq-h9-2oI"/>
+                            <constraint firstItem="y5t-fB-c3d" firstAttribute="top" secondItem="7QJ-fr-ly2" secondAttribute="bottom" id="bhe-Ak-cvC"/>
+                            <constraint firstItem="3fF-FU-t1l" firstAttribute="leading" secondItem="33t-Pl-p4g" secondAttribute="leading" id="jD1-ph-Xq6"/>
+                            <constraint firstItem="uD1-ES-aO6" firstAttribute="top" secondItem="fHW-Iw-clb" secondAttribute="bottom" id="kft-od-eil"/>
+                            <constraint firstAttribute="width" constant="35" id="nfx-r4-oFc"/>
+                            <constraint firstItem="3fF-FU-t1l" firstAttribute="top" secondItem="y5t-fB-c3d" secondAttribute="bottom" id="qAv-CG-jsa"/>
+                            <constraint firstItem="90E-02-h30" firstAttribute="leading" secondItem="fHW-Iw-clb" secondAttribute="leading" id="qNc-dk-up7"/>
+                            <constraint firstItem="h5x-32-Eiu" firstAttribute="leading" secondItem="7QJ-fr-ly2" secondAttribute="leading" id="qnL-Uz-S1I"/>
+                            <constraint firstItem="y5t-fB-c3d" firstAttribute="leading" secondItem="3fF-FU-t1l" secondAttribute="leading" id="s9P-uE-dkv"/>
+                            <constraint firstItem="33t-Pl-p4g" firstAttribute="leading" secondItem="90E-02-h30" secondAttribute="leading" id="vAn-Jr-Ouh"/>
+                            <constraint firstItem="fHW-Iw-clb" firstAttribute="leading" secondItem="uD1-ES-aO6" secondAttribute="leading" id="wTk-dI-qOZ"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusV">
+                                <real key="value" value="6"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="K30-Bj-g5F" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="0Uz-YQ-KTF"/>
+                <constraint firstItem="K30-Bj-g5F" firstAttribute="centerY" secondItem="gTV-IL-0wX" secondAttribute="centerY" id="CZU-Qc-wRv"/>
+                <constraint firstItem="K30-Bj-g5F" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" constant="1.5" id="Kmt-6t-DCA"/>
+            </constraints>
+            <connections>
+                <outlet property="artHeight" destination="44R-tx-jNX" id="UM9-q4-jxT"/>
+                <outlet property="cookHeight" destination="3Sf-v0-ZCO" id="gT9-4s-1Lo"/>
+                <outlet property="exerciseHeight" destination="Puw-Jq-sCa" id="c1e-Vy-v72"/>
+                <outlet property="journalHeight" destination="Pik-VV-TGT" id="6FT-o7-6sI"/>
+                <outlet property="meditationHeight" destination="t87-u3-dkM" id="A5b-en-p74"/>
+                <outlet property="musicHeight" destination="Oe4-As-OFL" id="uQg-xM-3hf"/>
+                <outlet property="readHeight" destination="Dki-oQ-XtJ" id="ZYk-XU-7Ul"/>
+                <outlet property="wellnessHeight" destination="Dr8-0r-Uak" id="AbI-6o-LcE"/>
+            </connections>
+            <point key="canvasLocation" x="-107.24637681159422" y="75"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="Art">
+            <color red="0.53299999237060547" green="0.87800002098083496" blue="0.73900002241134644" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Cook">
+            <color red="0.91500002145767212" green="0.69300001859664917" blue="0.43599998950958252" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Exercise">
+            <color red="0.58899998664855957" green="0.8410000205039978" blue="0.44299998879432678" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Journal">
+            <color red="0.97699999809265137" green="0.54699999094009399" blue="0.50400000810623169" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Meditation">
+            <color red="0.68300002813339233" green="0.78899997472763062" blue="0.74800002574920654" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Music">
+            <color red="0.76700001955032349" green="0.61100000143051147" blue="0.93800002336502075" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Read">
+            <color red="0.94700002670288086" green="0.91900002956390381" blue="0.52999997138977051" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Wellness">
+            <color red="0.57200002670288086" green="0.68199998140335083" blue="0.89800000190734863" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
